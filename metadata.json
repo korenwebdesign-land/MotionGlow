@@ -1,0 +1,7 @@
+{
+  "name": "Nano Banana v2",
+  "description": "AI-powered creative suite for generating and editing images with Gemini 2.5 Flash, then animating them into cinematic videos with Veo 3.1.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
